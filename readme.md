@@ -2,6 +2,7 @@
 # Automated News Data Scrapping
 
 This program code is used to perform web scraping on Indonesian news websites in order to automatically extract news data. The data extracted typically includes the news source, news headline, URL, news category, and time of extraction. The news websites from which data is extracted are as follows:
+- Detik
 - CNN
 - KOMPAS
 
